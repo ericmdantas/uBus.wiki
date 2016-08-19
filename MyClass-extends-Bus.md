@@ -7,13 +7,23 @@ Yes, definitely. It'd be the same as you do in Node:
      constructor() {
        super();
      }
+
+     yo() {
+        this.emit('yo!', {cool: true});
+     }
   }
 
   let myInstance = new MyClass();
 
   myInstance.on('some-event', (info) => {
-    console.log(info);
+    console.log(info); // ':D'
   });
+
+  myInstance.on('yo!', (info) => {
+    console.log(info); // {cool: true}
+  });
+
+  myInstance.yo();
 
   setTimeout(() => {
      myInstance.emit('some-event', ':D');
