@@ -1,12 +1,15 @@
 ```shell
 # npm run bench
+# on windows 10 (64 bits)
+# es2015 module
 
-on                      x 379,606 ops/sec ±1.26% (87 runs sampled)
-once                    x 221,307 ops/sec ±4.37% (70 runs sampled)
-off - single            x 307,957 ops/sec ±12.99% (86 runs sampled)
-off - array             x 354,512 ops/sec ±2.23% (88 runs sampled)
-emit - on               x 366,413 ops/sec ±1.37% (88 runs sampled)
-emit - on - params      x 357,461 ops/sec ±1.81% (88 runs sampled)
-emit - once             x 324,629 ops/sec ±7.30% (86 runs sampled)
-emit - once - params    x 370,222 ops/sec ±1.59% (90 runs sampled)
+
+on                    x          380,521 ops/sec ±1.15% (86 runs sampled)
+once                  x          227,738 ops/sec ±4.36% (72 runs sampled)
+off - single          x          313,417 ops/sec ±11.55% (82 runs sampled)
+off - array           x          379,185 ops/sec ±0.42% (92 runs sampled)
+emit - on             x          370,083 ops/sec ±0.91% (90 runs sampled)
+emit - on - params    x          370,337 ops/sec ±1.22% (92 runs sampled)
+emit - once           x          329,562 ops/sec ±7.65% (84 runs sampled)
+emit - once - params  x          388,217 ops/sec ±1.29% (88 runs sampled)
 ```
