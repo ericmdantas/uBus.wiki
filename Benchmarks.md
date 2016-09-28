@@ -1,6 +1,6 @@
 ```shell
 # npm run bench
-# on windows 10 (64 bits)
+# on windows 10 - i7 - 64 bits
 # es2015 module
 
 
